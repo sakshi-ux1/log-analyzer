@@ -1,0 +1,15 @@
+2025-08-27T16:32:02.054231+00:00 LAPTOP-S6920KUH postfix/pickup[1868]: 0D19A2000DD1: uid=1000 from=<alert@log-analyzer>
+2025-08-27T16:32:02.055220+00:00 LAPTOP-S6920KUH postfix/cleanup[2303]: 0D19A2000DD1: message-id=<20250827163202.0D19A2000DD1@LAPTOP-S6920KUH.localdomain>
+2025-08-27T16:32:02.058535+00:00 LAPTOP-S6920KUH postfix/qmgr[1869]: 0D19A2000DD1: from=<alert@log-analyzer>, size=1324, nrcpt=1 (queue active)
+2025-08-27T16:32:11.855200+00:00 LAPTOP-S6920KUH postfix/smtp[2282]: 0D19A2000DD1: to=<sakshi72960@gmail.com>, relay=gmail-smtp-in.l.google.com[172.253.118.27]:25, delay=9.8, delays=0.01/0/8.7/1.1, dsn=5.7.1, status=bounced (host gmail-smtp-in.l.google.com[172.253.118.27] said: 550-5.7.1 [223.181.107.225] The IP you're using to send mail is not authorized 550-5.7.1 to send email directly to our servers. Please use the SMTP relay at 550-5.7.1 your service provider instead. For more information, go to 550 5.7.1  https://support.google.com/mail/?p=NotAuthorizedError 41be03b00d2f7-b49cb8949a0si7811251a12.125 - gsmtp (in reply to end of DATA command))
+2025-08-27T16:32:11.859163+00:00 LAPTOP-S6920KUH postfix/cleanup[2303]: D115E2000DD2: message-id=<20250827163211.D115E2000DD2@LAPTOP-S6920KUH.localdomain>
+2025-08-27T16:32:11.863640+00:00 LAPTOP-S6920KUH postfix/bounce[2307]: 0D19A2000DD1: sender non-delivery notification: D115E2000DD2
+2025-08-27T16:32:11.864135+00:00 LAPTOP-S6920KUH postfix/qmgr[1869]: D115E2000DD2: from=<>, size=4183, nrcpt=1 (queue active)
+2025-08-27T16:32:11.864224+00:00 LAPTOP-S6920KUH postfix/qmgr[1869]: 0D19A2000DD1: removed
+2025-08-27T16:32:21.883112+00:00 LAPTOP-S6920KUH postfix/smtp[2283]: D115E2000DD2: to=<alert@log-analyzer>, relay=none, delay=10, delays=0.01/0/10/0, dsn=4.4.3, status=deferred (Host or domain name not found. Name service error for name=log-analyzer type=MX: Host not found, try again)
+2025-08-27T16:32:31.283731+00:00 LAPTOP-S6920KUH wsl-pro-service[184]: #033[36mINFO#033[0m Daemon: connecting to Windows Agent
+2025-08-27T16:32:31.284030+00:00 LAPTOP-S6920KUH wsl-pro-service[184]: #033[37mDEBUG#033[0m Updated systemd status to "Connecting"
+2025-08-27T16:32:31.286436+00:00 LAPTOP-S6920KUH wsl-pro-service[184]: #033[33mWARNING#033[0m Daemon: could not connect to Windows Agent: could not get address: could not read agent port file "/mnt/c/Users/skash/.ubuntupro/.address": open /mnt/c/Users/skash/.ubuntupro/.address: no such file or directory
+2025-08-27T16:32:31.286512+00:00 LAPTOP-S6920KUH wsl-pro-service[184]: #033[36mINFO#033[0m Reconnecting to Windows host in 60 seconds
+2025-08-27T16:32:31.286574+00:00 LAPTOP-S6920KUH wsl-pro-service[184]: #033[37mDEBUG#033[0m Updated systemd status to "Not connected: waiting to retry"
+2025-08-27T16:33:01.070664+00:00 LAPTOP-S6920KUH CRON[2470]: (skash) CMD (/home/skash/log-analyzer/send_alert.sh >> /home/skash/log-analyzer/cron.log 2>&1)

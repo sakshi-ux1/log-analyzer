@@ -1,0 +1,49 @@
+[ALERT] Errors detected in logs:
+[ALERT] Errors detected in logs:
+2025-08-27T16:25:10.168211+00:00 LAPTOP-S6920KUH postfix/smtp[2282]: 7FF032000C34: to=<sakshi72960@gmail.com>, relay=gmail-smtp-in.l.google.com[142.250.4.26]:25, delay=8.6, delays=0.01/0/7.5/1.2, dsn=5.7.1, status=bounced (host gmail-smtp-in.l.google.com[142.250.4.26] said: 550-5.7.1 [223.181.107.225] The IP you're using to send mail is not authorized 550-5.7.1 to send email directly to our servers. Please use the SMTP relay at 550-5.7.1 your service provider instead. For more information, go to 550 5.7.1  https://support.google.com/mail/?p=NotAuthorizedError d9443c01a7336-246688cdf4fsi89525685ad.582 - gsmtp (in reply to end of DATA command))
+2025-08-27T16:25:20.203513+00:00 LAPTOP-S6920KUH postfix/smtp[2283]: 292FF2000C36: to=<alert@log-analyzer>, relay=none, delay=10, delays=0.01/0/10/0, dsn=4.4.3, status=deferred (Host or domain name not found. Name service error for name=log-analyzer type=MX: Host not found, try again)
+[INFO] Alert sent to sakshi72960@gmail.com
+[INFO] Alert sent to sakshi72960@gmail.com
+[ALERT] Errors detected in logs:
+[ALERT] Errors detected in logs:
+2025-08-27T16:26:09.400990+00:00 LAPTOP-S6920KUH postfix/smtp[2282]: 918082000C40: to=<sakshi72960@gmail.com>, relay=gmail-smtp-in.l.google.com[142.250.4.26]:25, delay=7.8, delays=0.01/0/6.8/0.95, dsn=5.7.1, status=bounced (host gmail-smtp-in.l.google.com[142.250.4.26] said: 550-5.7.1 [223.181.107.225] The IP you're using to send mail is not authorized 550-5.7.1 to send email directly to our servers. Please use the SMTP relay at 550-5.7.1 your service provider instead. For more information, go to 550 5.7.1  https://support.google.com/mail/?p=NotAuthorizedError d2e1a72fcca58-77209eb1ec4si1302668b3a.709 - gsmtp (in reply to end of DATA command))
+2025-08-27T16:26:19.430345+00:00 LAPTOP-S6920KUH postfix/smtp[2283]: 6219E2000C46: to=<alert@log-analyzer>, relay=none, delay=10, delays=0.01/0/10/0, dsn=4.4.3, status=deferred (Host or domain name not found. Name service error for name=log-analyzer type=MX: Host not found, try again)
+[INFO] Alert sent to sakshi72960@gmail.com
+[INFO] Alert sent to sakshi72960@gmail.com
+[ALERT] Errors detected in logs:
+[ALERT] Errors detected in logs:
+2025-08-27T16:27:08.684431+00:00 LAPTOP-S6920KUH postfix/smtp[2282]: A4F1F2000C4E: to=<sakshi72960@gmail.com>, relay=gmail-smtp-in.l.google.com[142.250.4.26]:25, delay=7, delays=0.01/0/5.9/1, dsn=5.7.1, status=bounced (host gmail-smtp-in.l.google.com[142.250.4.26] said: 550-5.7.1 [223.181.107.225] The IP you're using to send mail is not authorized 550-5.7.1 to send email directly to our servers. Please use the SMTP relay at 550-5.7.1 your service provider instead. For more information, go to 550 5.7.1  https://support.google.com/mail/?p=NotAuthorizedError 41be03b00d2f7-b4c1ccb5df6si5271076a12.1323 - gsmtp (in reply to end of DATA command))
+2025-08-27T16:27:14.366896+00:00 LAPTOP-S6920KUH skash: INTERVIEW TEST ERROR triggered by Sakshi
+2025-08-27T16:27:18.704934+00:00 LAPTOP-S6920KUH postfix/smtp[2283]: A77DB2000C50: to=<alert@log-analyzer>, relay=none, delay=10, delays=0.01/0/10/0, dsn=4.4.3, status=deferred (Host or domain name not found. Name service error for name=log-analyzer type=MX: Host not found, try again)
+[INFO] Alert sent to sakshi72960@gmail.com
+[INFO] Alert sent to sakshi72960@gmail.com
+[ALERT] Errors detected in logs:
+[ALERT] Errors detected in logs:
+2025-08-27T16:28:09.372878+00:00 LAPTOP-S6920KUH postfix/smtp[2282]: B62612000C57: to=<sakshi72960@gmail.com>, relay=gmail-smtp-in.l.google.com[142.250.4.26]:25, delay=7.6, delays=0.01/0/6.7/0.95, dsn=5.7.1, status=bounced (host gmail-smtp-in.l.google.com[142.250.4.26] said: 550-5.7.1 [223.181.107.225] The IP you're using to send mail is not authorized 550-5.7.1 to send email directly to our servers. Please use the SMTP relay at 550-5.7.1 your service provider instead. For more information, go to 550 5.7.1  https://support.google.com/mail/?p=NotAuthorizedError 41be03b00d2f7-b49cbb9fb06si7919335a12.1244 - gsmtp (in reply to end of DATA command))
+2025-08-27T16:28:19.406503+00:00 LAPTOP-S6920KUH postfix/smtp[2283]: 5B4372000C58: to=<alert@log-analyzer>, relay=none, delay=10, delays=0.01/0/10/0, dsn=4.4.3, status=deferred (Host or domain name not found. Name service error for name=log-analyzer type=MX: Host not found, try again)
+[INFO] Alert sent to sakshi72960@gmail.com
+[INFO] Alert sent to sakshi72960@gmail.com
+[ALERT] Errors detected in logs:
+[ALERT] Errors detected in logs:
+2025-08-27T16:29:12.741833+00:00 LAPTOP-S6920KUH postfix/smtp[2282]: C814C2000C5F: to=<sakshi72960@gmail.com>, relay=gmail-smtp-in.l.google.com[142.250.4.26]:25, delay=11, delays=0.01/0/10/0.74, dsn=5.7.1, status=bounced (host gmail-smtp-in.l.google.com[142.250.4.26] said: 550-5.7.1 [223.181.107.225] The IP you're using to send mail is not authorized 550-5.7.1 to send email directly to our servers. Please use the SMTP relay at 550-5.7.1 your service provider instead. For more information, go to 550 5.7.1  https://support.google.com/mail/?p=NotAuthorizedError d2e1a72fcca58-772027da812si2321856b3a.871 - gsmtp (in reply to end of DATA command))
+2025-08-27T16:29:22.773887+00:00 LAPTOP-S6920KUH postfix/smtp[2283]: B567B2000C60: to=<alert@log-analyzer>, relay=none, delay=10, delays=0.01/0/10/0, dsn=4.4.3, status=deferred (Host or domain name not found. Name service error for name=log-analyzer type=MX: Host not found, try again)
+[INFO] Alert sent to sakshi72960@gmail.com
+[INFO] Alert sent to sakshi72960@gmail.com
+[ALERT] Errors detected in logs:
+[ALERT] Errors detected in logs:
+2025-08-27T16:30:14.754005+00:00 LAPTOP-S6920KUH postfix/smtp[2282]: DD9852000C63: to=<sakshi72960@gmail.com>, relay=gmail-smtp-in.l.google.com[142.250.4.26]:25, delay=13, delays=0.01/0/11/1.5, dsn=5.7.1, status=bounced (host gmail-smtp-in.l.google.com[142.250.4.26] said: 550-5.7.1 [223.181.107.225] The IP you're using to send mail is not authorized 550-5.7.1 to send email directly to our servers. Please use the SMTP relay at 550-5.7.1 your service provider instead. For more information, go to 550 5.7.1  https://support.google.com/mail/?p=NotAuthorizedError d9443c01a7336-2488c04b36bsi22118305ad.80 - gsmtp (in reply to end of DATA command))
+2025-08-27T16:30:24.784908+00:00 LAPTOP-S6920KUH postfix/smtp[2283]: B85072000C64: to=<alert@log-analyzer>, relay=none, delay=10, delays=0.01/0/10/0, dsn=4.4.3, status=deferred (Host or domain name not found. Name service error for name=log-analyzer type=MX: Host not found, try again)
+[INFO] Alert sent to sakshi72960@gmail.com
+[INFO] Alert sent to sakshi72960@gmail.com
+[ALERT] Errors detected in logs:
+[ALERT] Errors detected in logs:
+2025-08-27T16:31:20.240784+00:00 LAPTOP-S6920KUH postfix/smtp[2282]: EED4A2000C65: to=<sakshi72960@gmail.com>, relay=gmail-smtp-in.l.google.com[172.253.118.27]:25, delay=18, delays=0.01/0/17/1.4, dsn=5.7.1, status=bounced (host gmail-smtp-in.l.google.com[172.253.118.27] said: 550-5.7.1 [223.181.107.225] The IP you're using to send mail is not authorized 550-5.7.1 to send email directly to our servers. Please use the SMTP relay at 550-5.7.1 your service provider instead. For more information, go to 550 5.7.1  https://support.google.com/mail/?p=NotAuthorizedError d9443c01a7336-246688c9485si84454085ad.555 - gsmtp (in reply to end of DATA command))
+2025-08-27T16:31:30.269792+00:00 LAPTOP-S6920KUH postfix/smtp[2283]: 3AFB02000C66: to=<alert@log-analyzer>, relay=none, delay=10, delays=0.01/0/10/0, dsn=4.4.3, status=deferred (Host or domain name not found. Name service error for name=log-analyzer type=MX: Host not found, try again)
+[INFO] Alert sent to sakshi72960@gmail.com
+[INFO] Alert sent to sakshi72960@gmail.com
+[ALERT] Errors detected in logs:
+[ALERT] Errors detected in logs:
+2025-08-27T16:32:11.855200+00:00 LAPTOP-S6920KUH postfix/smtp[2282]: 0D19A2000DD1: to=<sakshi72960@gmail.com>, relay=gmail-smtp-in.l.google.com[172.253.118.27]:25, delay=9.8, delays=0.01/0/8.7/1.1, dsn=5.7.1, status=bounced (host gmail-smtp-in.l.google.com[172.253.118.27] said: 550-5.7.1 [223.181.107.225] The IP you're using to send mail is not authorized 550-5.7.1 to send email directly to our servers. Please use the SMTP relay at 550-5.7.1 your service provider instead. For more information, go to 550 5.7.1  https://support.google.com/mail/?p=NotAuthorizedError 41be03b00d2f7-b49cb8949a0si7811251a12.125 - gsmtp (in reply to end of DATA command))
+2025-08-27T16:32:21.883112+00:00 LAPTOP-S6920KUH postfix/smtp[2283]: D115E2000DD2: to=<alert@log-analyzer>, relay=none, delay=10, delays=0.01/0/10/0, dsn=4.4.3, status=deferred (Host or domain name not found. Name service error for name=log-analyzer type=MX: Host not found, try again)
+[INFO] Alert sent to sakshi72960@gmail.com
+[INFO] Alert sent to sakshi72960@gmail.com
